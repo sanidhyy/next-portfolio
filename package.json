@@ -88,7 +88,7 @@
     "react-lottie": "^2.5.0",
     "tailwind-merge": "^3.4.1",
     "tailwindcss-animate": "^1.0.7",
-    "three": "^0.187.0",
+    "three": "^0.188.0",
     "three-globe": "^2.45.6"
   },
   "devDependencies": {
